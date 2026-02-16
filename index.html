@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+
+    <nav>
+    <button onclick="showPage('habits')">Habits</button>
+    <button onclick="showPage('motivation')">Motivation</button>
+    <button onclick="showPage('contact')">Contact</button>
+    </nav>
+
+    <button id="darkToggle">Toggle Dark Mode</button>
+
+    <div id="habits" class="page">
+        <h1>Daily Habit Tracker</h1>
+        <p id="streak">Completed today: 0</p>
+
+        <input id="habitInput" placeholder="Enter habit..." />
+        <button id="addBtn">Add</button>
+
+        <ul id="habitList"></ul>
+    </div>
+
+    <div id="motivation" class="page" style="display:none">
+        <h2>Daily Motivation</h2>
+        <p id="quote">Loading...</p>
+        <button onclick="getQuote()">New Quote</button>
+    </div>
+
+    <div id="contact" class="page" style="display:none">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+        <input id="name" placeholder="Name" required />
+        <input id="email" type="email" placeholder="Email" required />
+        <textarea id="message" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+        </form>
+
+        <p id="formStatus"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
